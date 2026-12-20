@@ -1,0 +1,62 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Testing and coverage caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Local backups (kept locally, excluded from Git)
+backups/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local tooling / telemetry hooks
+.github/modernize/
+
+# Generated exports and reports (root and downloaded outputs)
+/pii_detection_report.csv
+/protected_dataset.csv
+/strategy_ranking.csv
+/privacy_utility_report.csv
+/privacy_exposure_report.csv
+/k_anonymity_groups.csv
+/k_anonymity_records.csv
+/datashield_l_diversity_report.csv
+/datashield_t_closeness_report.csv
+/datashield_disclosure_report.csv
+/datashield_privacy_compliance_report.csv
+/DataShield_AI_Comprehensive_Report.xlsx
+*.tmp
+*.bak
+*.log
+
+# Keep synthetic sample datasets tracked
+!sample_data/
+!sample_data/*.csv
